@@ -3,6 +3,8 @@ set -e
 
 PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 TOMCAT_HOME="$HOME/tomcat9-9.0.125"
+export CATALINA_HOME="$TOMCAT_HOME"
+export CATALINA_BASE="$TOMCAT_HOME"
 
 # Installer Tomcat si nécessaire
 if [ ! -x "$TOMCAT_HOME/bin/catalina.sh" ]; then
